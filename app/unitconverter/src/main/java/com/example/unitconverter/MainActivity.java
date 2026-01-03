@@ -30,7 +30,7 @@ public class MainActivity extends AppCompatActivity {
             double celsius = Double.parseDouble(editTextCelsius.getText().toString());
             double fahrenheit = (celsius * 9/5) + 32;
             Intent intent = new Intent(MainActivity.this, ResultActivity.class);
-            intent.putExtra("Fahrenheit", fahrenheit);
+            intent.putExtra("fahrenheit", fahrenheit);
             startActivity(intent);
 
         });
